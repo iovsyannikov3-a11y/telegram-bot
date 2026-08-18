@@ -1,0 +1,8 @@
+Alembic migrations.
+
+Create a revision:   alembic revision --autogenerate -m "message"
+Apply migrations:    alembic upgrade head
+Rollback one step:   alembic downgrade -1
+
+Database URL is taken from application settings (app/config/settings.py),
+never from alembic.ini.
